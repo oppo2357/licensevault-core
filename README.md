@@ -1,5 +1,7 @@
 # licensevault-core
 
+[![CI](https://github.com/oppo2357/licensevault-core/actions/workflows/ci.yml/badge.svg)](https://github.com/oppo2357/licensevault-core/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core library for **offline Ed25519 software license keys (`LV1.`)** and **signed monotonic Certificate Revocation Lists (CRLs)**.
 
 - **Interactive Browser Studio (Try Live):** [LicenseVault Interactive Studio](https://oppo2357.github.io/neon-forge-arcade/licensevault/?ref=github-licensevault-core)

@@ -1,0 +1,30 @@
+{
+  "name": "licensevault-core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency TypeScript offline Ed25519 software license key (LV1.) & monotonic signed CRL verifier core",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "keywords": [
+    "licensing",
+    "ed25519",
+    "offline-license",
+    "crl",
+    "saas",
+    "typescript",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
